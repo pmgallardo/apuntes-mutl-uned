@@ -53,22 +53,7 @@ Los alumnos deben completar todas las asignaturas del máster en un periodo máx
 
 [Preinscripción](https://app.uned.es/preinsc-alumno/inicio-master)
 
-### Elección de asignaturas
-
-Para esocger las asignaturas se recomienda revisar las siguientes fuentes:
-
-- Ficha de la asignatura
-- Opiniones de la asignatura
-- Estadísticas de asignaturas del máster
-
-Para revisar la ficha de la asignatura.
-
-Se recomienda revisar las entradas en este repositorio para cada asignatura, en la página principal.
-
-Se pueden ver las estadísticas de asignaturas en:  
-<https://app.uned.es/evacal/rendac.aspx>
-
-## Dependencias de asignaturas
+## Dependencias entre asignaturas
 
 ```{mermaid}
 graph TD
@@ -103,15 +88,57 @@ graph TD
     click TFM href "../tfm/" _blank
 ```
 
-Línea continua: recomendada  
-Línea punteada: beneficioso  
+
+::: {.callout-note appearance="simple"}
+**Leyenda**
+
+* *Azul oscuro*: Asignatura obligatoria.
+* *Azul claro*: Asignatura optativa.
+
+---
+
+* *Línea continua* (—): Asignatura previa conveniente.  
+* *Línea discontinua* (- - -): Asignatura previa complementaria (no estrictamente necesaria, pero ayuda).
+:::
+
+Adicionalmente, para poder presentar el Trabajo Fin de Máster es requisito haber superado todas las asignaturas en la convocatoria de febrero y junio de ese curso, o en cualquiera para cursos anteriores.
+
+## Elección
+
+**Consejos para la elección asignaturas**:
+
+- Considera las **[dependencias entre las asignaturas]**.(#dependencias-entre-asignaturas).
+- Evalúa la **dificultad y grado de satisfaccción** de las asignaturas:
+  - Revisa su ficha en este repositorio, incluyendo la descripción y las opiniones de antiguos alumnos.
+  - Pregunta en las [comunidades](#comunidades).
+  - Consulta las [estadísticas de rendimiento académico](https://app.uned.es/evacal/rendac.aspx), incluyendo:
+    - **Tasa de evaluación %**: porcentaje de estudiantes matriculados que se presentan al exámen o, en su defecto, realizan la evaluación.  
+    - **Tasa de éxito %**: porcentaje de aprobados entre los que han sido evaluados.
+    - **Tasa de rendimiento**: porcentaje de aprobados respecto a matriculados.
+    - **Valoración de la asignatura**: puntuación dada por los estudiantes.
+- Estima tu **tiempo semanal disponible para estudiar**, y determina el número de créditos a matricular en función de esto.
+- Revisa las asignaturas, teniendo en cuenta:
+  - **Duración** en número de créditos ECTS (4 ó 6)
+  - En qué **semestre** se cursan.
+  - Las [dependencias](#dependencias-de-asignaturas) con otras asignaturas.
+- Suponiendo 16 semanas lectivas por semestre, la **dedicación semanal por asignatura** se calcula como:
+
+$$\text{horas por semana necesarias} = (\text{créditos ECTS} * 25) / 16$$
+
+En resumen:
+
+| ECTS de asignatura | Dedicación semanal por asignatura (h) |
+| :-: | :-: |
+| 6 | 10 |
+
+Según la opinión de algunos antiguos alumnos, el número de créditos de la asignatura no se corresponde siempre con el número de horas que hay que dedicarla, por lo que en este sentido son más fiables las opiniones de los alumnos y las estadísticas 
 
 ## Reconocimiento de créditos
 
 [Enlace oficial a reconocimiento de créditos en másteres de la ETSII](https://www.uned.es/universidad/facultades/informatica/bienvenida/estudiantes/reconocimiento-creditos-master.html)  
 [Enlace a reconocimiento de créditos de la UNED](https://www.uned.es/universidad/inicio/atencion-estudiante/reconocimiento-creditos.html)  
 
-Solo se puede solicitar reconocimiento de créditos en la matrícula, no en la preinscripción. Para solicitarlo, es necesario contactar por correo electrónico con el Negociado de Másteres Oficiales de ETSII (ver contactos).
+Solo se puede solicitar reconocimiento de créditos en la matrícula, no en la preinscripción. Para solicitarlo, es necesario contactar por correo electrónico con el Negociado de Másteres Oficiales de ETSII (ver [contactos](general.qmd#contactos)).
 
 En caso de reconocimiento de créditos entre títulos de la UNED, no es necesario adjuntar certificado de calificaciones del alumno o documentación relacionada con la asignatura.
 
